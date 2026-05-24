@@ -10,7 +10,7 @@ ResumeTracker is designed with privacy as a core principle. This policy explains
 
 **Local-only storage.** All data you enter into ResumeTracker is stored exclusively on your device. This can include company names, job titles, application dates, cover-letter status, favorite status, resume display names, and other job-application records.
 
-**Resume files.** Uploaded resume files are stored locally on your device. Resumes typically contain personal information such as your full name, contact details, employment history, and education. The app treats these as sensitive content: files are protected at rest using iOS Data Protection at the Complete level. The app does not upload, copy, or transmit resume files to any developer-operated server or third-party service.
+**Resume files.** Uploaded resume files are stored locally on your device. Resumes typically contain personal information such as your full name, contact details, employment history, and education. The app does not upload, copy, or transmit resume files to any developer-operated server or third-party service.
 
 **No account required.** The app does not require you to create an account, provide an email address, or submit personal information to use its features.
 
@@ -28,7 +28,7 @@ ResumeTracker does not use third-party analytics, advertising, or crash-reportin
 
 ## Security
 
-Local files are protected using iOS Data Protection at the Complete level, which keeps them encrypted while the device is locked.
+ResumeTracker does not add its own app-level lock screen, password prompt, or biometric authentication. You can use iOS device-level protections, such as your device passcode, Face ID, Touch ID, and iCloud Backup settings, to control access to data on your device.
 
 ## Data Deletion
 
